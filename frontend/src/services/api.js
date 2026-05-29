@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const API = axios.create({
-  baseURL: '/api',
+  baseURL: 'https://nourishnet-mern-production.up.railway.app/api',
 });
 
 // Add token to headers if it exists
